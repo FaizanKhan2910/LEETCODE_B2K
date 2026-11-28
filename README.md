@@ -586,4 +586,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0986-interval-list-intersections](https://github.com/FaizanKhan2910/https-github.com-FaizanKhan2910-LEET/tree/master/0986-interval-list-intersections) |
+## Tree
+|  |
+| ------- |
+| [0543-diameter-of-binary-tree](https://github.com/FaizanKhan2910/https-github.com-FaizanKhan2910-LEET/tree/master/0543-diameter-of-binary-tree) |
+## Depth-First Search
+|  |
+| ------- |
+| [0543-diameter-of-binary-tree](https://github.com/FaizanKhan2910/https-github.com-FaizanKhan2910-LEET/tree/master/0543-diameter-of-binary-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0543-diameter-of-binary-tree](https://github.com/FaizanKhan2910/https-github.com-FaizanKhan2910-LEET/tree/master/0543-diameter-of-binary-tree) |
+## DP on Trees
+|  |
+| ------- |
+| [0543-diameter-of-binary-tree](https://github.com/FaizanKhan2910/https-github.com-FaizanKhan2910-LEET/tree/master/0543-diameter-of-binary-tree) |
 <!---LeetCode Topics End-->
