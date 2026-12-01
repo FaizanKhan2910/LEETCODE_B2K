@@ -451,6 +451,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/FaizanKhan2910/https-github.com-FaizanKhan2910-LEET/tree/master/0020-valid-parentheses) |
 | [0084-largest-rectangle-in-histogram](https://github.com/FaizanKhan2910/https-github.com-FaizanKhan2910-LEET/tree/master/0084-largest-rectangle-in-histogram) |
+| [0094-binary-tree-inorder-traversal](https://github.com/FaizanKhan2910/https-github.com-FaizanKhan2910-LEET/tree/master/0094-binary-tree-inorder-traversal) |
 | [0143-reorder-list](https://github.com/FaizanKhan2910/https-github.com-FaizanKhan2910-LEET/tree/master/0143-reorder-list) |
 | [0155-min-stack](https://github.com/FaizanKhan2910/https-github.com-FaizanKhan2910-LEET/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/FaizanKhan2910/https-github.com-FaizanKhan2910-LEET/tree/master/0232-implement-queue-using-stacks) |
@@ -593,6 +594,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/FaizanKhan2910/https-github.com-FaizanKhan2910-LEET/tree/master/0094-binary-tree-inorder-traversal) |
 | [0112-path-sum](https://github.com/FaizanKhan2910/https-github.com-FaizanKhan2910-LEET/tree/master/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/FaizanKhan2910/https-github.com-FaizanKhan2910-LEET/tree/master/0113-path-sum-ii) |
 | [0543-diameter-of-binary-tree](https://github.com/FaizanKhan2910/https-github.com-FaizanKhan2910-LEET/tree/master/0543-diameter-of-binary-tree) |
@@ -600,12 +602,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/FaizanKhan2910/https-github.com-FaizanKhan2910-LEET/tree/master/0094-binary-tree-inorder-traversal) |
 | [0112-path-sum](https://github.com/FaizanKhan2910/https-github.com-FaizanKhan2910-LEET/tree/master/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/FaizanKhan2910/https-github.com-FaizanKhan2910-LEET/tree/master/0113-path-sum-ii) |
 | [0543-diameter-of-binary-tree](https://github.com/FaizanKhan2910/https-github.com-FaizanKhan2910-LEET/tree/master/0543-diameter-of-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/FaizanKhan2910/https-github.com-FaizanKhan2910-LEET/tree/master/0094-binary-tree-inorder-traversal) |
 | [0112-path-sum](https://github.com/FaizanKhan2910/https-github.com-FaizanKhan2910-LEET/tree/master/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/FaizanKhan2910/https-github.com-FaizanKhan2910-LEET/tree/master/0113-path-sum-ii) |
 | [0543-diameter-of-binary-tree](https://github.com/FaizanKhan2910/https-github.com-FaizanKhan2910-LEET/tree/master/0543-diameter-of-binary-tree) |
