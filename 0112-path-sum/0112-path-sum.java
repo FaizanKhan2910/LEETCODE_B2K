@@ -21,13 +21,13 @@ class Solution {
         }
         if(root.left == null && root.right == null)
         {
-            return targetSum == root.val;
+          return targetSum == root.val;
         }
 
-        targetSum = targetSum - root.val;
+       targetSum = targetSum - root.val;
 
-        return (hasPathSum(root.left , targetSum) ||
-            hasPathSum(root.right , targetSum));
+
+        return hasPathSum(root.left , targetSum) || hasPathSum(root.right , targetSum);
 
     }
 }
