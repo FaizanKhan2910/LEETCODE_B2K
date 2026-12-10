@@ -13,11 +13,11 @@ class Solution {
         int a = operations[j][0];
         int b = operations[j][1];
        
-          int c = map.get(a);
-          nums[c] = b;
+          int idx = map.get(a);
+          nums[idx] = b;
 
           map.remove(a);
-          map.put(b , c);
+          map.put(b , idx);
 
         }
       
