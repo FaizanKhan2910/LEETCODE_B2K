@@ -10,15 +10,15 @@
 
 class Solution {
     public TreeNode lowestCommonAncestor(TreeNode root, TreeNode p, TreeNode q) {
-        
-        while(root != null){
+        TreeNode sabkabaap = root;
+        while(sabkabaap != null){
 
-            if(p.val < root.val && q.val < root.val){
-                root = root.left;
-            }else if( p.val > root.val && q.val > root.val){
-                root = root.right;
+            if(p.val < sabkabaap.val && q.val < sabkabaap.val){
+                sabkabaap = sabkabaap.left;
+            }else if( p.val > sabkabaap.val && q.val > sabkabaap.val){
+                sabkabaap = sabkabaap.right;
             }else {
-                return root;
+                return sabkabaap;
             }
         }
         return null;
