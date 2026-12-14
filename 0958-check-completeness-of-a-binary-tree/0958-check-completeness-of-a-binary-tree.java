@@ -15,32 +15,25 @@
  */
 class Solution {
     public boolean isCompleteTree(TreeNode root) {
-       if(root == null)
-       {
-        return true;
-       }
-       Queue<TreeNode> q = new LinkedList<>();
-       q.add(root);
-       boolean nullPnt = false;
+    boolean nullFound = false;
+    Queue<TreeNode> q = new LinkedList<>();
+        q.add(root);
 
-       while(!q.isEmpty())
-       {
-        TreeNode t = q.poll();
-        if( t == null)
-        {
-            nullPnt = true;
-        }else{
-            if(nullPnt)
-            return false;
+        while(!q.isEmpty()){
 
-
-            q.add(t.left);
-          q.add(t.right);
+            TreeNode t = q.poll();
+       
+            if(t == null){
+                nullFound = true;
+            }else{
+                if(nullFound){
+                    return false;
+                }
+                q.add(t.left);
+                q.add(t.right);
+            }
         }
 
-          
-       }
-
-       return true;
+        return true;
     }
 }
