@@ -14,24 +14,24 @@
  * }
  */
 class Solution {
-   
     public int sumNumbers(TreeNode root) {
-        return solve(root , 0);
-    }
-
-    public int solve(TreeNode root , int digit){
         
-        if(root == null){
+        return sol(root , 0);
+    }
+    public int sol(TreeNode root, int sum){
+        if(root == null)
+        {
             return 0;
         }
-       
-        digit = digit * 10 + root.val;
+
+        sum = sum * 10 + root.val;
 
         if(root.left == null && root.right == null)
         {
-           return digit;
+            return sum;
         }
 
-        return solve(root.left, digit) + solve(root.right, digit);
+        return sol(root.left , sum) + sol(root.right , sum);
     }
+    
 }
