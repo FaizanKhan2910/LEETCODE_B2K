@@ -18,11 +18,11 @@ class Solution {
         if(root == null){
             return true;
         }
-        if(root != null && Math.abs(height(root.left) - height(root.right)) > 1){
-            return false;
-        }
-
-        return isBalanced(root.left) && isBalanced(root.right);
+    if((Math.abs(height(root.left)- height(root.right)) > 1))
+    {
+        return false;
+    }
+return isBalanced(root.left) && isBalanced(root.right);
     }
     public int height(TreeNode root)
     {
@@ -30,6 +30,7 @@ class Solution {
         {
             return 0;
         }
+
         int left = height(root.left);
         int right = height(root.right);
 
