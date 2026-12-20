@@ -4,19 +4,21 @@ class Solution {
 
         for(int i = 0 ; i < s.length(); i++)
         {
-            char ch = s.charAt(i);
-            if(!st.isEmpty() && st.peek() == ch){
+            if(!st.isEmpty() && st.peek() == s.charAt(i) )
+            {
                 st.pop();
-            }else {
-                    st.push(ch);
+            }else
+            {
+ st.push(s.charAt(i));
             }
-         }
+           
+        }
+        StringBuilder ans = new StringBuilder();
+        for(char ch : st){
 
-         StringBuilder str = new StringBuilder();
-         while(!st.isEmpty()){
-            str.append(st.pop());
-         }
+                ans.append(ch);
+        }
 
-return str.reverse().toString();
+        return ans.toString();
     }
 }
