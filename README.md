@@ -118,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/FaizanKhan2910/https-github.com-FaizanKhan2910-LEET/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/FaizanKhan2910/https-github.com-FaizanKhan2910-LEET/tree/master/3360-stone-removal-game) |
 | [3842-toggle-light-bulbs](https://github.com/FaizanKhan2910/https-github.com-FaizanKhan2910-LEET/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/FaizanKhan2910/https-github.com-FaizanKhan2910-LEET/tree/master/3894-traffic-signal-color) |
 ## Math
 |  |
 | ------- |
@@ -161,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2769-find-the-maximum-achievable-number](https://github.com/FaizanKhan2910/https-github.com-FaizanKhan2910-LEET/tree/master/2769-find-the-maximum-achievable-number) |
 | [3360-stone-removal-game](https://github.com/FaizanKhan2910/https-github.com-FaizanKhan2910-LEET/tree/master/3360-stone-removal-game) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/FaizanKhan2910/https-github.com-FaizanKhan2910-LEET/tree/master/3723-maximize-sum-of-squares-of-digits) |
+| [3894-traffic-signal-color](https://github.com/FaizanKhan2910/https-github.com-FaizanKhan2910-LEET/tree/master/3894-traffic-signal-color) |
 | [3945-digit-frequency-score](https://github.com/FaizanKhan2910/https-github.com-FaizanKhan2910-LEET/tree/master/3945-digit-frequency-score) |
 ## Divide and Conquer
 |  |
@@ -393,6 +395,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1816-truncate-sentence](https://github.com/FaizanKhan2910/https-github.com-FaizanKhan2910-LEET/tree/master/1816-truncate-sentence) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/FaizanKhan2910/https-github.com-FaizanKhan2910-LEET/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/FaizanKhan2910/https-github.com-FaizanKhan2910-LEET/tree/master/2114-maximum-number-of-words-found-in-sentences) |
+| [3894-traffic-signal-color](https://github.com/FaizanKhan2910/https-github.com-FaizanKhan2910-LEET/tree/master/3894-traffic-signal-color) |
 ## String Matching
 |  |
 | ------- |
