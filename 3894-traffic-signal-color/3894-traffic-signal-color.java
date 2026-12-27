@@ -7,8 +7,10 @@ class Solution {
        return "Orange";
     }else if( timer <= 90 && timer > 30){
        return "Red";
+    }else {
+   return "Invalid";
     }
-        return "Invalid";
+     
     
     }
 }
